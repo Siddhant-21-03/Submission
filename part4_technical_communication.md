@@ -28,4 +28,4 @@ Overall, these challenges are manageable with a small amount of extra testing an
 
 ---
 
-Note: This document was edited for clarity and completeness.
+Note: This document was edited for clarity, completeness, and flow.

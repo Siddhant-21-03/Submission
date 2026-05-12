@@ -90,4 +90,4 @@ Because this is a new plugin, it does not affect existing installs unless users 
 
 ---
 
-Note: This document was edited for clarity and completeness.
+Note: This document was edited for clarity, completeness, and flow.

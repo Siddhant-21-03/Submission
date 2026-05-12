@@ -97,4 +97,4 @@ Repository URL: https://github.com/airbytehq/airbyte
 
 ---
 
-Note: This document was edited for clarity and completeness.
+Note: This document was edited for clarity, completeness, and flow.
